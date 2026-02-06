@@ -13,7 +13,6 @@ What makes this article especially interesting is how relevant it still is today
 
 git config updated
 
----
 
 ## Comment by murun
 
@@ -22,3 +21,5 @@ I found this article particularly insightful because it explains *why* software 
 What stood out to me most is how relevant Brooks’ ideas still are today. Despite advancements like modern frameworks and AI-assisted development, challenges such as requirement changes, system design, and human communication remain unavoidable. This article reinforces the importance of focusing on problem understanding and design rather than relying on a single tool to “solve” software engineering.
 
 Overall, this was a valuable read that sets realistic expectations for both new and experienced developers.
+
+
