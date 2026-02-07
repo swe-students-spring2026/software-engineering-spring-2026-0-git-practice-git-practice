@@ -14,3 +14,10 @@ What makes this article especially interesting is how relevant it still is today
 ### Commment from Tao Xie (tx715)
 
 I think this article on No Silver Bullet is interesting because it gives a new perspecive on how technology breakthroughs will not necessarily improve software engineering's productivity. The essay highlights the importance of human creativity and problem solving despite advances in AI tools. I think this is an important concept moving forward as AI becomes more advanced. 
+
+## Comment by murun
+
+I found this article interesting because it clearly explains why software engineering
+does not have a single “silver bullet” solution. The idea that some complexity is
+essential and cannot be removed helped me better understand why many software
+projects remain challenging even with modern tools.
